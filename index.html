@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="내 폰">
+<meta name="robots" content="noindex">
+<title>내 폰</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css?v=1798000222">
+</head>
+<body>
+<div id="hello" hidden></div>
+<div id="phone" class="phone" hidden>
+  <div id="wall" class="wall"></div>
+  <div class="hs-clock"><div id="hsDate" class="hs-date"></div><div id="hsTime" class="hs-time"></div></div>
+  <div id="hsWidget" class="hs-widget"></div>
+  <div id="hsGrid" class="hs-grid"></div>
+  <div class="hs-dots"><i></i></div>
+  <div id="hsDock" class="hs-dock"></div>
+</div>
+<div id="mini" class="mini" hidden>
+  <div class="backstrip"><button class="tohome">‹ 홈</button></div>
+  <header class="bar"><button class="ib" id="miniLeft"></button><b class="title" id="miniTitle"></b><button class="ib" id="miniAct"></button></header>
+  <div id="miniBody" class="scroll"></div>
+  <div id="setWrap" class="setwrap" hidden>
+    <div id="setBox" class="scroll setscroll"></div>
+    <div id="saveRow" class="saverow" hidden><button class="btn soft" id="cancelSet">되돌리기</button><button class="btn blue" id="saveSet">저장</button></div>
+  </div>
+  <div id="miniFoot"></div>
+</div>
+<div id="app" hidden>
+  <div class="backstrip"><button class="tohome">‹ 홈</button></div>
+  <section id="t-home" class="pane">
+    <header class="bar"><button id="meFace" class="fbtn" aria-label="내 프로필"></button><b class="title">홈</b><span class="sp36"></span></header>
+    <nav id="tabsTop" class="toptabs"><button data-v="all" class="on">전체</button><button data-v="official">공계</button><button data-v="secret">비계</button><button data-v="mine">내 글</button></nav>
+    <div id="feed" class="scroll"></div>
+    <button id="fab" class="fab" aria-label="새 게시물"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+  </section>
+  <section id="t-dm" class="pane" hidden>
+    <header class="bar" id="dmHead"></header>
+    <div id="dmBox" class="scroll dmscroll"></div>
+    <form id="dmForm" class="dminput" autocomplete="off">
+      <label class="ib" aria-label="사진"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="9" cy="10" r="1.8" fill="currentColor"/><path d="m4 18 5-5 4 4 3-3 4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><input type="file" id="dmPic" accept="image/*" hidden></label>
+      <textarea id="dmIn" rows="1" placeholder="새 메시지 작성"></textarea>
+      <button class="ib" type="submit" aria-label="보내기"><svg viewBox="0 0 24 24"><path d="M3.4 20.4 21 12 3.4 3.6 3.4 10l12.6 2-12.6 2z" fill="currentColor"/></svg></button>
+    </form>
+  </section>
+  <nav class="navbar" hidden>
+    <button data-t="home" class="on" aria-label="홈"><svg viewBox="0 0 24 24"><path d="M3.5 10.5 12 3.5l8.5 7V20a1 1 0 0 1-1 1h-5v-6h-5v6h-5a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg></button>
+    <button data-t="dm" aria-label="메시지"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="m3.8 6.5 8.2 6 8.2-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><i id="dmBadge" class="badge" hidden></i></button>
+  </nav>
+</div>
+<div id="layer" class="layer" hidden>
+    <header class="bar"><button id="layerBack" class="ib" aria-label="뒤로"><svg viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><b class="title" id="layerTitle"></b><span class="sp36"></span></header>
+    <div id="layerBody" class="scroll"></div>
+    <div id="layerFoot"></div>
+</div>
+<div id="modal" class="modal" hidden><div id="modalBox" class="mbox"></div></div>
+<div id="toast" class="toast" hidden></div>
+<script src="app.js?v=1798000222"></script>
+</body>
+</html>
